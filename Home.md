@@ -1,5 +1,7 @@
 Welcome to the GodotCreeper wiki!
 
+[Game plan](Game-plan)
+
 Creating a [procedural landscape](Landscape)
 
 Fluid simulation:
