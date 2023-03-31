@@ -12,6 +12,7 @@ Misc:
 * Use PackedVector2Array ???
 * Use custom drawing to update simulation (see [link](https://docs.godotengine.org/en/stable/tutorials/2d/custom_drawing_in_2d.html))
 * Add flow direction arrows (use bitmaps for selecting the image, like the marching squares)
+  * Up=1, right=2, down=4, left=8
 * Add settled indicator
 * Add option to enable/disable debug info (flow direction arrows and settled indicator)
 
