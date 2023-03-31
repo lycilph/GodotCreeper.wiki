@@ -9,6 +9,7 @@ Misc:
 * Both should be in the same repository...
 
 **Update 2D fluid test**:
+* Use PackedVector2Array ???
 * Use custom drawing to update simulation (see [link](https://docs.godotengine.org/en/stable/tutorials/2d/custom_drawing_in_2d.html))
 * Add flow direction arrows
 * Add settled indicator
