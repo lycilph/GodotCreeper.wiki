@@ -6,6 +6,12 @@ Misc:
 Infrastructure:
 * Create a new GodotCreeperTest project
 * Clean up current GodotCreeper project
+* Both should be in the same repository...
+
+**Update 2D fluid test**:
+* Add flow direction arrows
+* Add settled indicator
+* Add option to enable/disable debug info (flow direction arrows and settled indicator)
 
 **Load and render map**:
 * Load a dev level from json
