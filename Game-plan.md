@@ -11,7 +11,7 @@ Misc:
 **Update 2D fluid test**:
 * Use PackedVector2Array ???
 * Use custom drawing to update simulation (see [link](https://docs.godotengine.org/en/stable/tutorials/2d/custom_drawing_in_2d.html))
-* Add flow direction arrows
+* Add flow direction arrows (use bitmaps for selecting the image, like the marching squares)
 * Add settled indicator
 * Add option to enable/disable debug info (flow direction arrows and settled indicator)
 
