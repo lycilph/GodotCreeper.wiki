@@ -3,15 +3,15 @@ This is the overall plan/goals for the game:
 Misc:
 * Use feature tags for development (jump straight to a dev level etc.)
 
-Infrastructure:
-* Create a new GodotCreeperTest project
-* Clean up current GodotCreeper project
-* Both should be in the same repository...
-
 **Update 2D fluid test**:
 * Add flow direction arrows
 * Add settled indicator
 * Add option to enable/disable debug info (flow direction arrows and settled indicator)
+
+**Infrastructure**:
+* Create a new GodotCreeperTest project
+* Clean up current GodotCreeper project
+* Both should be in the same repository...
 
 **Load and render map**:
 * Load a dev level from json
