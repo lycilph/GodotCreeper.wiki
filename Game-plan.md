@@ -3,6 +3,10 @@ This is the overall plan/goals for the game:
 Misc:
 * Use feature tags for development (jump straight to a dev level etc.)
 
+Infrastructure:
+* Create a new GodotCreeperTest project
+* Clean up current GodotCreeper project
+
 **Load and render map**:
 * Load a dev level from json
 * Create map from level (using tilemap)
