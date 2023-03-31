@@ -1,2 +1,19 @@
 This is the overall plan/goals for the game:
 
+Misc:
+* Use feature tags for development (jump straight to a dev level etc.)
+
+**Load and render map**:
+* Load a dev level from json
+* Create map from level (using tilemap)
+  * Split map into layers (Each layer is 1 unit heigh)
+  * Use marching squares to make each layer (see [here](../Landscape))
+
+**Create new maps**:
+* Use noise generator to create a noise map
+  * Add buttons to recreate map
+  * Add options to change settings for noise generator
+  * Add button to save map
+* When saving map
+  * Scale map to range [0,10]
+  * Save to json
