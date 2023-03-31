@@ -3,11 +3,6 @@ This is the overall plan/goals for the game:
 Misc:
 * Use feature tags for development (jump straight to a dev level etc.)
 
-**Infrastructure**:
-* Create a new GodotCreeperTest project
-* Clean up current GodotCreeper project
-* Both should be in the same repository...
-
 **Update 2D fluid test**:
 * Use PackedVector2Array ???
 * Use custom drawing to update simulation (see [link](https://docs.godotengine.org/en/stable/tutorials/2d/custom_drawing_in_2d.html))
