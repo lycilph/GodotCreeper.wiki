@@ -8,3 +8,11 @@ Misc ideas
 
 Optimization ideas (for later):
 * run CA (cellular automata) in a compute shader
+
+New Idea:
+Step 1:
+* Flow water down
+Step 2:
+* Flow water left + right
+Step 3:
+* Flow water up
